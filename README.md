@@ -6,7 +6,7 @@ Thì nói gì thì nói, lời đầu tiên vẫn phải là, **chúc mừng gi�
 
 Năm nay lạ thiệt đó. Tui quá khứ cũng không nghĩ tui bây giờ vẫn còn nói chuyện với bà được đâu @@. Nhưng mà tốt quá rùi, trông bà vẫn rất hapi hapi. Thấy được bà kết bạn nhiều bạn hơn, đi đây đi đó nhiều hơn, thử làm nhiều thứ hơn, tui thực sự thấy được một cvi thực sự lively hơn hẳn áa.
 
-Nhưng mah nhiều cái bà không khác gì thiệt, vẫn tíu vẫn trẩu như trước =))). Có lẽ một phần tui cũng không biết nhiều về mặt khác của bà, thế nhưng tui tự tin cũng hiểu một phần của cvi rằng, ur still trying to do better, những chuyện buồn thì ngày ngày còn mất th mah @@. Thế nên là, cvi 2027 cố gắng hạnh phúc nhiều hơn nữa nhá.
+Nhưng mah nhiều cái bà không khác gì thiệt, vẫn tíu vẫn trẩu như trước =))). Có lẽ một phần tui cũng không biết nhiều về mặt khác của bà, thế nhưng tui tự tin cũng hiểu một phần của cvi rằng, you're still trying to do better, chuyện buồn thì cvi cũng hóa chuyện vui hihi. Thế nên là, cvi 2027 cố gắng hạnh phúc nhiều hơn nữa nhá.
 
 <p align="center"><img src="assets/den.svg" width="100%" alt="Dây đèn"></p>
 
